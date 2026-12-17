@@ -231,13 +231,26 @@ function Users() {
 
                             <form onSubmit={handleSubmit}>
                                 <div className="user-form-group">
-                                    <label htmlFor="name">Full Name *</label>
+                                    <label htmlFor="first_name">First Name *</label>
                                     <input
-                                        id="name"
+                                        id="first_name"
                                         className="user-input"
-                                        name="name"
-                                        placeholder="Enter full name"
-                                        value={form.name}
+                                        name="first_name"
+                                        placeholder="Enter First Name"
+                                        value={form.first_name}
+                                        onChange={handleChange}
+                                        required
+                                    />
+                                </div>
+
+                                <div className="user-form-group">
+                                    <label htmlFor="last_name">Last Name *</label>
+                                    <input
+                                        id="last_name"
+                                        className="user-input"
+                                        name="last_name"
+                                        placeholder="Enter Last Name"
+                                        value={form.last_name}
                                         onChange={handleChange}
                                         required
                                     />
